@@ -1,0 +1,6 @@
+[
+    {"id": "1", "nombre": "iPhone 17 Pro", "precio": 1099, "img": "img/iphone-17-pro.jpg"},
+    {"id": "2", "nombre": "iPhone Air", "precio": 999, "img": "img/iphone-air.jpg"},
+    {"id": "3", "nombre": "iPhone 17", "precio": 799, "img": "img/iphone-17.jpg"},
+    {"id": "4", "nombre": "iPhone 16e", "precio": 599, "img": "img/iphone-16e.jpg"}
+]
